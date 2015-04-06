@@ -6,4 +6,4 @@ Reactive is simple and fast library for working with html dom structure. You do 
 
 ## Modules
 * DOM:
-* * [Basic dom element usages](https://github.com/stanislavhacker/Reactive/wiki/module:-DOM---basic-dom-element-usage)
+1. [Basic dom element usages](https://github.com/stanislavhacker/Reactive/wiki/module:-DOM---basic-dom-element-usage)
