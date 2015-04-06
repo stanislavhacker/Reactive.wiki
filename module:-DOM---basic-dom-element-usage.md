@@ -23,11 +23,14 @@ document.body.appendChild(div.getLive());
 var div = dom.div(
   dom.attr("id", "template"),
   dom.div(
-    dom.div(dom.text("Title")),
     dom.div(
-       dom.classes("body"),
-       dom.span(dom.text("Content"))
-    )
+      dom.text("Title")),
+      dom.div(
+         dom.classes("body"),
+         dom.span(
+           dom.text("Content")
+         )
+      )
   )
 );
 document.body.appendChild(div.getLive());
