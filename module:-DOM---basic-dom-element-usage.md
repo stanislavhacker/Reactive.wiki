@@ -83,7 +83,8 @@ document.body.appendChild(element.getLive());
 ```html
 <div id="Name">
   <div class="blue title">Name</div>
-  <div class="blue content" style="background: blue;">This is content</div></div>
+  <div class="blue content" style="background: blue;">This is content</div>
+</div>
 ```
 
 Now if we call `color.setValue("red")` we get this html:
@@ -93,5 +94,6 @@ Now if we call `color.setValue("red")` we get this html:
 ```html
 <div id="Name">
   <div class="red title">Name</div>
-  <div class="red content" style="background: red;">This is content</div></div>
+  <div class="red content" style="background: red;">This is content</div>
+</div>
 ```
